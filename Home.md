@@ -1,0 +1,37 @@
+Welcome to the SpringBoot-Example-Project wiki!
+
+Before running install java and maven
+
+For apt packet manager:
+```
+# apt-get install mvn default-jre
+```
+For pacman packet manager:
+```
+# pacman -S maven jre11-openjdk 
+```
+ Clone repository and make maven clean install after changing direcory.
+I don't implemented tests so if you run with tests it will fail.
+
+```
+$ git clone https://github.com/PxChainWarden/SpringBoot-Example-Project.git
+$ cd SpringBoot-Example-Project/FilmsApp/
+$ mvn clean install -DskipTests
+```
+ After maven finished building we can start our application. It runs on http://localhost:8081/
+```
+$ cd target/
+$ java -jar FilmsApp-0.0.1-SNAPSHOT.jar
+```
+
+App got 2 main pages;
+ 
+ localhost:8081/
+
+ localhost:8081/admin
+
+ Inside localhost:8081/admin we can choose beetwen movies and actors which redirects us to a page you can create/edit/delete movies and actors.
+ 
+ Inside localhost:8081/ we can see list of movies. If we click on a movie it redirects us to movie details page.
+
+ Both pages can filter results by movie name, movie type, actor and sort by release date.
