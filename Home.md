@@ -35,3 +35,5 @@ App got 2 main pages;
  Inside localhost:8081/ we can see list of movies. If we click on a movie it redirects us to movie details page.
 
  Both pages can filter results by movie name, movie type, actor and sort by release date.
+
+ Url is not required when adding movie. Multiple actors can selected, actors can searched and can removed by pressing backspace.
