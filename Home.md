@@ -36,4 +36,4 @@ App got 2 main pages;
 
  Both pages can filter results by movie name, movie type, actor and sort by release date.
 
- Url is not required when adding movie. Multiple actors can selected, actors can searched and can removed by pressing backspace.
+ Url is not required, multiple actors can selected, actors can searched and can removed by pressing backspace when adding/editing movie.
