@@ -2,6 +2,14 @@ Welcome to the SpringBoot-Example-Project wiki!
 
 Before running install java and maven
 
+Windows:
+
+[Get JDK-11](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
+
+[Get Maven](http://maven.apache.org/install.html)
+
+Linux:
+
 For apt packet manager:
 ```
 # apt-get install mvn default-jre
