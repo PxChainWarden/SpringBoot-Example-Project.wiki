@@ -38,4 +38,4 @@ App got 2 main pages;
 
  Url is not required, multiple actors can selected, actors can searched and can removed by pressing backspace when adding/editing movie.
 
- Database is empty when freshly installed. I would suggest add some actors then some movies to test how app works.
+ Database is empty when freshly installed. I would suggest add some actors then add some movies to test how app works.
