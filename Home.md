@@ -11,25 +11,25 @@ Windows:
 Linux:
 
 For apt packet manager:
-```
-# apt-get install mvn default-jre
+```bash
+root@pc:~# apt-get install mvn default-jre
 ```
 For pacman packet manager:
-```
-# pacman -S maven jre11-openjdk 
+```bash
+root@pc:~# pacman -S maven jre11-openjdk 
 ```
  Clone repository and make maven clean install after changing direcory.
 I don't implemented tests so if you run with tests it will fail.
 
-```
-$ git clone https://github.com/PxChainWarden/SpringBoot-Example-Project.git
-$ cd SpringBoot-Example-Project/FilmsApp/
-$ mvn clean install -DskipTests
+```bash
+user@pc:~$ git clone https://github.com/PxChainWarden/SpringBoot-Example-Project.git
+user@pc:~$ cd SpringBoot-Example-Project/FilmsApp/
+user@pc:~/SpringBoot-Example-Project/FilmsApp/$ mvn clean install -DskipTests
 ```
  After maven finished building we can start our application. It runs on http://localhost:8081/
-```
-$ cd target/
-$ java -jar FilmsApp-0.0.1-SNAPSHOT.jar
+```bash
+user@pc:~/SpringBoot-Example-Project/FilmsApp/$ cd target/
+user@pc:~/SpringBoot-Example-Project/FilmsApp/target/$ java -jar FilmsApp-0.0.1-SNAPSHOT.jar
 ```
 
 App got 2 main pages;
